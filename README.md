@@ -1,2 +1,2 @@
-# Shine-test
-History of Mongolia
+
+https://github.com/munkhmundo-code/Shine-test
